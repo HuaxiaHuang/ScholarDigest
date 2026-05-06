@@ -1,0 +1,81 @@
+{
+  "_description": "领域定义 — 可手动编辑。id=领域标识符(与Sci_RAG一致), name_cn=中文名, keywords=关联关键词",
+
+  "domains": [
+    {
+      "id": "multidisciplinary",
+      "name_cn": "综合",
+      "keywords": ["science", "nature", "multidisciplinary"]
+    },
+    {
+      "id": "microbiology",
+      "name_cn": "微生物学",
+      "keywords": ["microbiology", "bacteria", "archaea", "fungi", "virus", "microorganism"]
+    },
+    {
+      "id": "microbial_ecology",
+      "name_cn": "微生物生态学",
+      "keywords": ["microbial ecology", "microbiome", "microbiota", "community"]
+    },
+    {
+      "id": "environmental_microbiology",
+      "name_cn": "环境微生物学",
+      "keywords": ["environmental microbiology", "water", "soil", "bioremediation"]
+    },
+    {
+      "id": "environmental_science",
+      "name_cn": "环境科学",
+      "keywords": ["environmental science", "pollution", "climate", "sustainability"]
+    },
+    {
+      "id": "marine_science",
+      "name_cn": "海洋科学",
+      "keywords": ["marine", "ocean", "sea", "coastal", "aquatic"]
+    },
+    {
+      "id": "marine_microbiology",
+      "name_cn": "海洋微生物学",
+      "keywords": ["marine microbiology", "marine bacteria", "marine archaea"]
+    },
+    {
+      "id": "marine_microbial_ecology",
+      "name_cn": "海洋微生物生态学",
+      "keywords": ["marine microbial ecology", "ocean microbiome"]
+    },
+    {
+      "id": "bioinformatics",
+      "name_cn": "生物信息学",
+      "keywords": ["bioinformatics", "computational biology", "pipeline", "algorithm", "tool"]
+    },
+    {
+      "id": "microbiome_bioinformatics",
+      "name_cn": "微生物组生物信息学",
+      "keywords": ["microbiome bioinformatics", "metagenomics", "16S", "shotgun"]
+    },
+    {
+      "id": "genomics_and_metagenomics",
+      "name_cn": "基因组学与宏基因组学",
+      "keywords": ["genomics", "metagenomics", "genome", "sequencing", "assembly"]
+    },
+    {
+      "id": "synthetic_biology",
+      "name_cn": "合成生物学",
+      "keywords": ["synthetic biology", "genetic engineering", "metabolic engineering"]
+    },
+    {
+      "id": "biology",
+      "name_cn": "生物学",
+      "keywords": ["biology", "cell biology", "molecular biology", "evolution"]
+    },
+    {
+      "id": "biomedical_sciences",
+      "name_cn": "生物医学",
+      "keywords": ["biomedical", "medicine", "clinical", "disease", "therapy"]
+    },
+    {
+      "id": "virology",
+      "name_cn": "病毒学",
+      "keywords": ["virology", "virus", "viral", "phage"]
+    }
+  ]
+}

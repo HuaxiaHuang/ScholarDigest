@@ -1,0 +1,219 @@
+{
+  "_description": "科学期刊影响力数据库 — 可手动编辑此文件以添加/修改期刊。格式: 期刊名 → {if, issn, publisher, domains, tier}",
+
+  "Nature": {
+    "if": 50.5, "issn": "0028-0836", "publisher": "Springer Nature",
+    "domains": ["multidisciplinary"], "tier": "top"
+  },
+  "Science": {
+    "if": 44.8, "issn": "0036-8075", "publisher": "AAAS",
+    "domains": ["multidisciplinary"], "tier": "top"
+  },
+  "Cell": {
+    "if": 45.6, "issn": "0092-8674", "publisher": "Elsevier",
+    "domains": ["biology", "biomedical_sciences"], "tier": "top"
+  },
+  "Nature Communications": {
+    "if": 14.7, "issn": "2041-1723", "publisher": "Springer Nature",
+    "domains": ["multidisciplinary"], "tier": "top"
+  },
+  "Science Advances": {
+    "if": 11.7, "issn": "2375-2548", "publisher": "AAAS",
+    "domains": ["multidisciplinary"], "tier": "top"
+  },
+  "PNAS": {
+    "if": 9.4, "issn": "0027-8424", "publisher": "National Academy of Sciences",
+    "domains": ["multidisciplinary"], "tier": "top"
+  },
+  "National Science Review": {
+    "if": 16.3, "issn": "2095-5138", "publisher": "Oxford",
+    "domains": ["multidisciplinary"], "tier": "top"
+  },
+  "Research": {
+    "if": 8.5, "issn": "2096-5168", "publisher": "AAAS/CAST",
+    "domains": ["multidisciplinary"], "tier": "high"
+  },
+
+  "Nature Microbiology": {
+    "if": 20.5, "issn": "2058-5276", "publisher": "Springer Nature",
+    "domains": ["microbiology", "microbial_ecology"], "tier": "top"
+  },
+  "Nature Reviews Microbiology": {
+    "if": 69.2, "issn": "1740-1526", "publisher": "Springer Nature",
+    "domains": ["microbiology"], "tier": "top"
+  },
+  "The ISME Journal": {
+    "if": 10.8, "issn": "1751-7362", "publisher": "Springer Nature",
+    "domains": ["microbial_ecology", "microbiology", "environmental_microbiology"], "tier": "top"
+  },
+  "ISME Communications": {
+    "if": 4.5, "issn": "2730-6151", "publisher": "Springer Nature",
+    "domains": ["microbial_ecology"], "tier": "high"
+  },
+  "Microbiome": {
+    "if": 13.8, "issn": "2049-2618", "publisher": "BioMed Central",
+    "domains": ["microbiome_bioinformatics", "microbiology", "microbial_ecology"], "tier": "top"
+  },
+  "Cell Host & Microbe": {
+    "if": 20.6, "issn": "1931-3128", "publisher": "Elsevier",
+    "domains": ["microbiology", "microbiome_bioinformatics"], "tier": "top"
+  },
+  "FEMS Microbiology Reviews": {
+    "if": 10.5, "issn": "0168-6445", "publisher": "Oxford",
+    "domains": ["microbiology"], "tier": "top"
+  },
+  "Trends in Microbiology": {
+    "if": 14.0, "issn": "0966-842X", "publisher": "Elsevier",
+    "domains": ["microbiology"], "tier": "top"
+  },
+  "mBio": {
+    "if": 5.1, "issn": "2150-7511", "publisher": "ASM",
+    "domains": ["microbiology"], "tier": "high"
+  },
+  "mSystems": {
+    "if": 5.0, "issn": "2379-5077", "publisher": "ASM",
+    "domains": ["microbiology", "microbiome_bioinformatics"], "tier": "high"
+  },
+  "Environmental Microbiology": {
+    "if": 4.3, "issn": "1462-2912", "publisher": "Wiley",
+    "domains": ["environmental_microbiology", "microbial_ecology"], "tier": "high"
+  },
+  "Applied and Environmental Microbiology": {
+    "if": 3.9, "issn": "0099-2240", "publisher": "ASM",
+    "domains": ["microbiology", "environmental_microbiology"], "tier": "high"
+  },
+  "Frontiers in Microbiology": {
+    "if": 4.0, "issn": "1664-302X", "publisher": "Frontiers",
+    "domains": ["microbiology"], "tier": "high"
+  },
+  "Microbiology Spectrum": {
+    "if": 3.7, "issn": "2165-0497", "publisher": "ASM",
+    "domains": ["microbiology"], "tier": "medium"
+  },
+
+  "Water Research": {
+    "if": 11.4, "issn": "0043-1354", "publisher": "Elsevier",
+    "domains": ["environmental_science", "environmental_microbiology"], "tier": "top"
+  },
+  "Environmental Science & Technology": {
+    "if": 10.8, "issn": "0013-936X", "publisher": "ACS",
+    "domains": ["environmental_science"], "tier": "top"
+  },
+  "Global Change Biology": {
+    "if": 10.8, "issn": "1354-1013", "publisher": "Wiley",
+    "domains": ["environmental_science", "microbial_ecology"], "tier": "top"
+  },
+  "Environment International": {
+    "if": 10.3, "issn": "0160-4120", "publisher": "Elsevier",
+    "domains": ["environmental_science"], "tier": "top"
+  },
+  "Journal of Hazardous Materials": {
+    "if": 12.2, "issn": "0304-3894", "publisher": "Elsevier",
+    "domains": ["environmental_science"], "tier": "top"
+  },
+  "Science of the Total Environment": {
+    "if": 8.2, "issn": "0048-9697", "publisher": "Elsevier",
+    "domains": ["environmental_science"], "tier": "high"
+  },
+
+  "Limnology and Oceanography": {
+    "if": 4.5, "issn": "0024-3590", "publisher": "Wiley",
+    "domains": ["marine_science", "marine_microbial_ecology"], "tier": "top"
+  },
+  "Annual Review of Marine Science": {
+    "if": 14.3, "issn": "1941-1405", "publisher": "Annual Reviews",
+    "domains": ["marine_science", "marine_microbiology"], "tier": "top"
+  },
+  "Progress in Oceanography": {
+    "if": 3.8, "issn": "0079-6611", "publisher": "Elsevier",
+    "domains": ["marine_science"], "tier": "high"
+  },
+  "Frontiers in Marine Science": {
+    "if": 2.8, "issn": "2296-7745", "publisher": "Frontiers",
+    "domains": ["marine_science", "marine_microbiology"], "tier": "high"
+  },
+  "Marine Pollution Bulletin": {
+    "if": 5.3, "issn": "0025-326X", "publisher": "Elsevier",
+    "domains": ["marine_science"], "tier": "high"
+  },
+
+  "Bioinformatics": {
+    "if": 4.4, "issn": "1367-4811", "publisher": "Oxford",
+    "domains": ["bioinformatics", "microbiome_bioinformatics"], "tier": "top"
+  },
+  "Briefings in Bioinformatics": {
+    "if": 6.8, "issn": "1467-5463", "publisher": "Oxford",
+    "domains": ["bioinformatics", "microbiome_bioinformatics"], "tier": "top"
+  },
+  "Nucleic Acids Research": {
+    "if": 16.6, "issn": "0305-1048", "publisher": "Oxford",
+    "domains": ["bioinformatics", "genomics_and_metagenomics", "synthetic_biology"], "tier": "top"
+  },
+  "Genome Biology": {
+    "if": 10.1, "issn": "1474-760X", "publisher": "BioMed Central",
+    "domains": ["bioinformatics", "genomics_and_metagenomics"], "tier": "top"
+  },
+  "Nature Methods": {
+    "if": 36.1, "issn": "1548-7091", "publisher": "Springer Nature",
+    "domains": ["bioinformatics", "genomics_and_metagenomics"], "tier": "top"
+  },
+  "Nature Biotechnology": {
+    "if": 33.1, "issn": "1087-0156", "publisher": "Springer Nature",
+    "domains": ["bioinformatics", "synthetic_biology", "genomics_and_metagenomics"], "tier": "top"
+  },
+  "PLOS Computational Biology": {
+    "if": 3.8, "issn": "1553-734X", "publisher": "PLOS",
+    "domains": ["bioinformatics", "microbiome_bioinformatics"], "tier": "high"
+  },
+  "BMC Bioinformatics": {
+    "if": 2.9, "issn": "1471-2105", "publisher": "BioMed Central",
+    "domains": ["bioinformatics"], "tier": "medium"
+  },
+
+  "Nature Genetics": {
+    "if": 31.7, "issn": "1061-4036", "publisher": "Springer Nature",
+    "domains": ["genomics_and_metagenomics", "bioinformatics"], "tier": "top"
+  },
+  "Genome Research": {
+    "if": 6.2, "issn": "1088-9051", "publisher": "CSHL Press",
+    "domains": ["genomics_and_metagenomics"], "tier": "top"
+  },
+  "Molecular Biology and Evolution": {
+    "if": 8.5, "issn": "0737-4038", "publisher": "Oxford",
+    "domains": ["genomics_and_metagenomics", "biology"], "tier": "top"
+  },
+
+  "ACS Synthetic Biology": {
+    "if": 3.7, "issn": "2161-5063", "publisher": "ACS",
+    "domains": ["synthetic_biology"], "tier": "top"
+  },
+  "Metabolic Engineering": {
+    "if": 6.8, "issn": "1096-7176", "publisher": "Elsevier",
+    "domains": ["synthetic_biology"], "tier": "top"
+  },
+
+  "Nature Cell Biology": {
+    "if": 17.3, "issn": "1465-7392", "publisher": "Springer Nature",
+    "domains": ["biology", "biomedical_sciences"], "tier": "top"
+  },
+  "Nature Medicine": {
+    "if": 58.7, "issn": "1078-8956", "publisher": "Springer Nature",
+    "domains": ["biomedical_sciences"], "tier": "top"
+  },
+  "Current Biology": {
+    "if": 8.1, "issn": "0960-9822", "publisher": "Elsevier",
+    "domains": ["biology"], "tier": "top"
+  },
+  "eLife": {
+    "if": 6.4, "issn": "2050-084X", "publisher": "eLife Sciences",
+    "domains": ["biology"], "tier": "top"
+  },
+  "PLOS Biology": {
+    "if": 7.8, "issn": "1545-7885", "publisher": "PLOS",
+    "domains": ["biology"], "tier": "top"
+  },
+  "BMC Biology": {
+    "if": 4.4, "issn": "1741-7007", "publisher": "BioMed Central",
+    "domains": ["biology"], "tier": "high"
+  }
+}

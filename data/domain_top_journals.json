@@ -1,0 +1,46 @@
+{
+  "_description": "中科院分区顶刊补充 — IF不高但领域内公认顶刊。可手动编辑此文件以添加/修改。键=领域ID, 值=期刊名列表",
+
+  "microbiology": [
+    "The ISME Journal", "mBio", "FEMS Microbiology Reviews", "Trends in Microbiology"
+  ],
+  "microbial_ecology": [
+    "The ISME Journal", "Microbiome", "Environmental Microbiology", "FEMS Microbiology Ecology"
+  ],
+  "environmental_microbiology": [
+    "The ISME Journal", "Environmental Microbiology", "Applied and Environmental Microbiology"
+  ],
+  "environmental_science": [
+    "Water Research", "Environmental Science & Technology", "Global Change Biology"
+  ],
+  "marine_science": [
+    "Limnology and Oceanography", "Annual Review of Marine Science", "Frontiers in Marine Science"
+  ],
+  "marine_microbiology": [
+    "The ISME Journal", "Limnology and Oceanography"
+  ],
+  "marine_microbial_ecology": [
+    "The ISME Journal", "Limnology and Oceanography"
+  ],
+  "bioinformatics": [
+    "Bioinformatics", "Briefings in Bioinformatics", "Nucleic Acids Research"
+  ],
+  "microbiome_bioinformatics": [
+    "Microbiome", "Bioinformatics", "Briefings in Bioinformatics"
+  ],
+  "genomics_and_metagenomics": [
+    "Nature Genetics", "Genome Research", "Genome Biology"
+  ],
+  "synthetic_biology": [
+    "ACS Synthetic Biology", "Metabolic Engineering", "Nature Biotechnology"
+  ],
+  "biology": [
+    "Current Biology", "eLife", "PLOS Biology", "BMC Biology"
+  ],
+  "biomedical_sciences": [
+    "Nature Medicine", "Cell Host & Microbe"
+  ],
+  "virology": [
+    "Cell Host & Microbe"
+  ]
+}
